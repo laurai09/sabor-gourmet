@@ -1,0 +1,16 @@
+# =========================================================================
+# Configuración de conexión a la base de datos - Sabor Gourmet
+# Este archivo va en: src/main/resources/db.properties
+# (se copia automáticamente a WEB-INF/classes al compilar/desplegar)
+#
+# IMPORTANTE (buena práctica de seguridad):
+# - Este archivo de EJEMPLO puede subirse al repositorio con valores
+#   ficticios (db.properties.example).
+# - El archivo REAL con las credenciales de cada ambiente (desarrollo,
+#   pruebas, producción) NO debe subirse a git: agréguese a .gitignore.
+# =========================================================================
+
+db.driver=com.mysql.cj.jdbc.Driver
+db.url=jdbc:mysql://localhost:3306/sabor_gourmet?useSSL=false&serverTimezone=UTC&characterEncoding=UTF-8
+db.user=saborgourmet_app
+db.password=CAMBIA_ESTA_CONTRASENA

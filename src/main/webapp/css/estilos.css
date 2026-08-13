@@ -1,0 +1,49 @@
+/* Estilos generales - Sabor Gourmet */
+* { box-sizing: border-box; }
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #fdf6ec;
+    margin: 0;
+    color: #333;
+}
+header {
+    background: #d35400;
+    color: #fff;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header a { color: #fff; text-decoration: none; margin-left: 16px; font-weight: 600; }
+main { max-width: 960px; margin: 24px auto; padding: 0 16px; }
+.tarjeta {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; }
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 6px 0 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+button, .btn {
+    background: #d35400;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+}
+button:hover, .btn:hover { background: #a84300; }
+.error { background: #fdecea; color: #c0392b; padding: 10px; border-radius: 6px; margin-bottom: 12px; }
+.exito { background: #eafaf1; color: #1e8449; padding: 10px; border-radius: 6px; margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #eee; }

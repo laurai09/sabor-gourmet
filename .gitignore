@@ -1,0 +1,22 @@
+# Compilados
+target/
+*.class
+*.war
+
+# Configuración sensible de ambiente (NO subir credenciales reales)
+src/main/resources/db.properties
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
