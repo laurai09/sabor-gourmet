@@ -1,0 +1,5 @@
+// Build script raiz del proyecto. Declara los plugins de Android/Kotlin
+// usados por los distintos modulos (en este caso, solo :app).
+plugins {
+    id 'com.android.application' version '8.4.0' apply false
+}

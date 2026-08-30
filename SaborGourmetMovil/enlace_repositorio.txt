@@ -1,0 +1,9 @@
+Repositorio de control de versiones (Git) - Proyecto Sabor Gourmet
+Evidencia GA8-220501096-AA2-EV02 (modulo movil Android)
+
+URL del repositorio: https://github.com/laurai09/sabor-gourmet
+
+Nota: subir la carpeta SaborGourmetMovil/ (codigo del cliente Android)
+dentro de este mismo repositorio, en una rama feature/app-movil-android,
+como se explica en la seccion "Control de versiones" del documento
+evidencia_GA8-220501096-AA2-EV02.pdf

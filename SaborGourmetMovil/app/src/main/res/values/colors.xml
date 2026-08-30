@@ -1,0 +1,9 @@
+<resources>
+    <color name="colorPrimario">#E4572E</color>
+    <color name="colorPrimarioOscuro">#B8451F</color>
+    <color name="colorAcento">#F3A712</color>
+    <color name="colorFondo">#FFFBF5</color>
+    <color name="colorTextoPrimario">#292929</color>
+    <color name="colorTextoSecundario">#6B6B6B</color>
+    <color name="white">#FFFFFF</color>
+</resources>

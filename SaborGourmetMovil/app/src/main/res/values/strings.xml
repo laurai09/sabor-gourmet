@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Sabor Gourmet</string>
+    <string name="titulo_login">Bienvenido a Sabor Gourmet</string>
+    <string name="ver_carrito_formato">Ver carrito (%1$d)</string>
+</resources>
